@@ -1,7 +1,5 @@
 ![](http://i.imgur.com/Nqf157M.png)
 
- # Welcome to the co_36_resistance3.Altis wiki!
-
 ## What is it?
 A persistent Capture the island Pub sever mission for Arma 3
 
